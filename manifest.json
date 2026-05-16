@@ -1,0 +1,42 @@
+{
+  "name": "LeadHouse CRM",
+  "short_name": "LeadHouse",
+  "description": "Gestão de Leads Imobiliários para Corretores",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#070B17",
+  "theme_color": "#0A0F1E",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect width='192' height='192' rx='40' fill='%230A0F1E'/><rect width='192' height='192' rx='40' fill='url(%23g)'/><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%233B82F6'/><stop offset='1' stop-color='%236366F1'/></linearGradient></defs><path d='M96 40L48 76v76h28V104h40v48h28V76z' fill='white'/></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='100' fill='%230A0F1E'/><rect width='512' height='512' rx='100' fill='url(%23g)'/><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%233B82F6'/><stop offset='1' stop-color='%236366F1'/></linearGradient></defs><path d='M256 100L130 196v220h76V256h100v160h76V196z' fill='white'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "productivity"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Novo Lead",
+      "short_name": "Lead",
+      "description": "Cadastrar novo lead",
+      "url": "/index.html#leads"
+    },
+    {
+      "name": "Funil Kanban",
+      "short_name": "Funil",
+      "description": "Ver funil de vendas",
+      "url": "/index.html#kanban"
+    }
+  ],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
